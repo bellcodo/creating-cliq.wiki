@@ -55,7 +55,7 @@ frame.start()
 
 * Get the students into the good habit of running the code after any modifications in order to catch syntax or logic errors early.
 
-### The first objects: Cliq
+### The first objects: Cliq and Circle
 > The first step in building cliq is adding a new object. At this point we are going to teach by example and just write the Cliq object. 
 
 ```python
@@ -93,3 +93,16 @@ cliq = Cliq()
 ```
 
 * **And run it!**
+
+### Reading the **docs**
+> Reading documentation can be quite arduous. One of the challenges is getting oriented to the format and layout of the documentation. After practicing getting to the docs and reading parts for important information the act of looking things up should become easier.
+
+* Open a new codeskupltor.
+* Click on the **docs** link on the top right.
+* Find the 'Graphics Modules' tab on the top and select it.
+* Drop down the 'SimpleGUI Module - Canvas'
+* In this menu you'll find another drop down for 'Draw Circle on Canvas'
+* The first line in the details box is showing the syntax of drawing a circle
+Syntax: `canvas.draw_circle(center_point, radius, line_width, line_color)`
+
+
