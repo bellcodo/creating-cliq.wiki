@@ -106,4 +106,9 @@ cliq = Cliq()
 
 Syntax: `canvas.draw_circle(center_point, radius, line_width, line_color)`
 
+### Updating shape attributes
+> The doc syntax shows the necessary parameters to draw a circle. The `center_point` and `radius` are intuitive, but `line_width` and `line_color` would only be knowable from the docs. Now that we know what shape_attributes to add to the ShapeAttribute class we can update it and prepare the draw function.
+
+* 
+
 
