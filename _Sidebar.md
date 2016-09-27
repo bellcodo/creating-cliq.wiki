@@ -1,0 +1,44 @@
+### hello-dojo-universe
+* First repo for the dojo!
+  * [ link ](../../hello-dojo-universe)
+  * [ wiki ](../../hello-dojo-universe/wiki)
+
+### activity-picker
+* `activity_picker` module using random and urllib2.
+  * [ link ](../../activity-picker)
+  * [ wiki ](../../activity-picker/wiki)
+
+### building-a-webapp
+* Building a webapp! Using heroku and deploy pipeline.
+  * [ link ](../../building-a-webapp)
+  * [ wiki ](../../building-a-webapp/wiki)
+
+### supreme-system
+* django tutorial webapp
+  * [ link ](../../supreme-system)
+  * [ wiki ](../../supreme-system/wiki)
+
+### laughing-meme
+* typing picker module using random and urllib2.
+  * [ link ](../../laughing-meme)
+  * [ wiki ](../../laughing-meme/wiki)
+
+### refactored-octo-robot
+* typing picker released to profile in webapp
+  * [ link ](../../refactored-octo-robot)
+  * [ wiki ](../../refactored-octo-robot/wiki)
+
+### ideal-octo-spoon
+* what it means to exist virtually --profile in webapp
+  * [ link ](../../ideal-octo-spoon)
+  * [ wiki ](../../ideal-octo-spoon/wiki)
+
+### dragon-realm-game
+* a text based dungeon game
+  * [ link ](../../dragon-realm-game)
+  * [ wiki ](../../dragon-realm-game/wiki)
+
+### creating-cliq
+* sprite development
+  * [ link ](../../creating-cliq)
+  * [ wiki ](../../creating-cliq/wiki)
