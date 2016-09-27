@@ -136,7 +136,7 @@ cliq = Cliq()
 
 * Create a new method on Cliq called `draw_me` which takes the canvas param.
 * Have draw me call the canvas.draw_circle function.
-* It looks better to make cliq `radius = 20`
+* It looks better to make cliq `radius = 20` and `fill_color = "Yellow"`.
 
 ```python
 import simplegui
@@ -150,7 +150,7 @@ class ShapeAttribute:
     def __init__(self):
         self.line_width = 5
         self.line_color = "Blue"
-        self.fill_color = "Green"
+        self.fill_color = "Yellow"
 
 class Cliq:
     def __init__(self):
