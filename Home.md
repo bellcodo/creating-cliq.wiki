@@ -71,8 +71,7 @@ cliq = Cliq()
 * `class Cliq:` is similar to metal cookie cutter
 * `Cliq()` is similar to the action of cutting out a new gingerbread man
 * `cliq` is similar to the actual gingerbread man cookie you could ice
-
-* Don't forget to run it again and make sure the object stub is working.
+* **Don't forget** to run it again and make sure the object stub is working.
 
 > Cliq needs to be able to draw herself. As promised she will be a circle and so our first *attribute* will be a circle object. Its a good idea to pause here and let the students come up with the properties of a circle.
 
@@ -93,4 +92,4 @@ class Cliq:
 cliq = Cliq()
 ```
 
-* And run it!
+* **And run it!**
