@@ -1,3 +1,36 @@
 # Creating Cliq
 > As a formal objective, we want the students to desire working on their programs from dojo outside of class. To encourage that mentality dojo sessions need to hook the students by the content/theme, but also give them the tools to enhance the program. In this session we are going to blaze through the basics of CodeSkulptors gui packages in order to invent a character named Cliq. Cliq is a circle that will be animated to move around the screen over the course of a couple of dojos.
 
+## Introducing Cliq
+### Cleaning up the template file
+> All codeskulptors start with the same example code
+
+```python
+# CodeSkulptor runs Python programs in your browser.
+# Click the upper left button to run this simple demo.
+
+# CodeSkulptor runs in Chrome 18+, Firefox 11+, and Safari 6+.
+# Some features may work in other browsers, but do not expect
+# full functionality.  It does NOT run in Internet Explorer.
+
+import simplegui
+
+message = "Welcome!"
+
+# Handler for mouse click
+def click():
+    global message
+    message = "Good job!"
+
+# Handler to draw on canvas
+def draw(canvas):
+    canvas.draw_text(message, [50,112], 48, "Red")
+
+# Create a frame and assign callbacks to event handlers
+frame = simplegui.create_frame("Home", 300, 200)
+frame.add_button("Click me", click)
+frame.set_draw_handler(draw)
+
+# Start the frame animation
+frame.start()
+```
