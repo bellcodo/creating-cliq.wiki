@@ -35,17 +35,17 @@ frame.set_draw_handler(draw)
 frame.start()
 ```
 
-* Remove all of the pieces about the message and clicking the button till you get
+* Remove all of the pieces about the message and clicking the button.
+* Note that you have to add `pass` to the body of the draw function.
 
 ```python
 import simplegui
 
 def draw(canvas):
-	pass
+    pass
 
 # Create a frame and assign callbacks to event handlers
 frame = simplegui.create_frame("Home", 300, 200)
-frame.add_button("Click me", click)
 frame.set_draw_handler(draw)
 
 # Start the frame animation
