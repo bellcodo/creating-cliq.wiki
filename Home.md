@@ -73,6 +73,20 @@ cliq = Cliq()
 > Cliq needs to be able to draw herself. As promised she will be a circle and so our first *attribute* will be a circle object.
 
 ```python
+class Circle:
+    def __init__(self):
+        self.center_point = (100,100)
+        self.radius = 10
+
+class ShapeAttribute:
+    pass
+
+class Cliq:
+    def __init__(self):
+        self.circle_shape = Circle()
+        self.shape_attributes = ShapeAttribute()
+
+cliq = Cliq()
 ```
 
 
