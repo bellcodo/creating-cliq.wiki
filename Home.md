@@ -37,6 +37,7 @@ frame.start()
 
 * Remove all of the pieces about the message and clicking the button.
 * Note that you have to add `pass` to the body of the draw function.
+* Also, lets expand the window to `(500,500)`
 
 ```python
 import simplegui
@@ -45,7 +46,7 @@ def draw(canvas):
     pass
 
 # Create a frame and assign callbacks to event handlers
-frame = simplegui.create_frame("Home", 300, 200)
+frame = simplegui.create_frame("Home", 500, 500)
 frame.set_draw_handler(draw)
 
 # Start the frame animation
