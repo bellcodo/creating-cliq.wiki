@@ -99,9 +99,9 @@ cliq = Cliq()
 
 * Open a new codeskupltor.
 * Click on the **docs** link on the top right.
-* Find the 'Graphics Modules' tab on the top and select it.
-* Drop down the 'SimpleGUI Module - Canvas'
-* In this menu you'll find another drop down for 'Draw Circle on Canvas'
+* Find the **Graphics Modules** tab on the top and select it.
+* Drop down the **SimpleGUI Module - Canvas**
+* In this menu you'll find another drop down for **Draw Circle on Canvas**
 * The first line in the details box is showing the syntax of drawing a circle
 
 Syntax: `canvas.draw_circle(center_point, radius, line_width, line_color)`
