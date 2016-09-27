@@ -109,6 +109,74 @@ Syntax: `canvas.draw_circle(center_point, radius, line_width, line_color)`
 ### Updating shape attributes
 > The doc syntax shows the necessary parameters to draw a circle. The `center_point` and `radius` are intuitive, but `line_width` and `line_color` would only be knowable from the docs. Now that we know what shape_attributes to add to the ShapeAttribute class we can update it and prepare the draw function.
 
-* 
+```python
+class Circle:
+    def __init__(self):
+        self.center_point = (100,100)
+        self.radius = 10
+
+class ShapeAttribute:
+    def __init__(self):
+        self.line_width = 5
+        self.line_color = "Blue"
+        self.fill_color = "Green"
+
+class Cliq:
+    def __init__(self):
+        self.circle_shape = Circle()
+        self.shape_attributes = ShapeAttribute()
+
+cliq = Cliq()
+```
+
+* **And run it!**
+
+### Giving Cliq Draw Power!
+> Objects are not useful if they just contain buckets of properties. What gives OO power is adding behavior. We now want to give Cliq the power to draw herself into existence on the screen.
+
+* Create a new method on Cliq called `draw_me` which takes the canvas param.
+* Have draw me call the canvas.draw_circle function.
+* It looks better to make cliq `radius = 20`
+
+```python
+import simplegui
+
+class Circle:
+    def __init__(self):
+        self.center_point = (100,100)
+        self.radius = 20
+
+class ShapeAttribute:
+    def __init__(self):
+        self.line_width = 5
+        self.line_color = "Blue"
+        self.fill_color = "Green"
+
+class Cliq:
+    def __init__(self):
+        self.circle_shape = Circle()
+        self.shape_attributes = ShapeAttribute()
+        
+    def draw_me(self, canvas):
+        canvas.draw_circle(
+            self.circle_shape.center_point,
+            self.circle_shape.radius,
+            self.shape_attributes.line_width,
+            self.shape_attributes.line_color,
+            self.shape_attributes.fill_color
+        )
+
+cliq = Cliq()
+
+def draw(canvas):
+    cliq.draw_me(canvas)
+
+# Create a frame and assign callbacks to event handlers
+frame = simplegui.create_frame("Home", 500, 500)
+frame.set_draw_handler(draw)
+
+# Start the frame animation
+frame.start()
+```
 
 
