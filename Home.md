@@ -52,3 +52,20 @@ frame.set_draw_handler(draw)
 # Start the frame animation
 frame.start()
 ```
+
+> The first step in building cliq is adding a new object. At this point we are going to teach by example and just write the Cliq object. 
+
+```python
+class Cliq:
+    def __init__(self):
+        pass
+
+cliq = Cliq()
+```
+
+> Its important to briefly explain what this code is doing using an analogy. I've had good success with cookie cutters and gingerbread man. The class definition is like a metal cookie cutter. When you *instantiate* a new instance of cliq its similar to cutting out a ginger bread man that a child could add icing to. so...
+
+* `class Cliq:` is similar to metal cookie cutter
+* `Cliq()` is similar to the action of cutting out a new gingerbread man
+* `cliq` is similar to the actual gingerbread man cookie you could ice
+
