@@ -53,6 +53,8 @@ frame.set_draw_handler(draw)
 frame.start()
 ```
 
+* Get the students into the good habit of running the code after any modifications in order to catch syntax or logic errors early.
+
 ### The first objects: Cliq
 > The first step in building cliq is adding a new object. At this point we are going to teach by example and just write the Cliq object. 
 
@@ -64,13 +66,15 @@ class Cliq:
 cliq = Cliq()
 ```
 
-> Its important to briefly explain what this code is doing using an analogy. I've had good success with cookie cutters and gingerbread man. The class definition is like a metal cookie cutter. When you *instantiate* a new instance of cliq its similar to cutting out a ginger bread man that a child could add icing to. so...
+> Its important to briefly explain what this code is doing using an analogy. I've had good success with cookie cutters and gingerbread man. The class definition is like a metal cookie cutter. When you *instantiate* a new instance of cliq its similar to cutting out a gingerbread man that a child could add icing to. so...
 
 * `class Cliq:` is similar to metal cookie cutter
 * `Cliq()` is similar to the action of cutting out a new gingerbread man
 * `cliq` is similar to the actual gingerbread man cookie you could ice
 
-> Cliq needs to be able to draw herself. As promised she will be a circle and so our first *attribute* will be a circle object.
+* Don't forget to run it again and make sure the object stub is working.
+
+> Cliq needs to be able to draw herself. As promised she will be a circle and so our first *attribute* will be a circle object. Its a good idea to pause here and let the students come up with the properties of a circle.
 
 ```python
 class Circle:
@@ -89,4 +93,4 @@ class Cliq:
 cliq = Cliq()
 ```
 
-
+* And run it!
