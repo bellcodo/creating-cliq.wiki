@@ -179,4 +179,14 @@ frame.set_draw_handler(draw)
 frame.start()
 ```
 
+# Part 2 - making her move
+1. Move the frame variable to the top
+2. Checked the docs for keydown handler
+3. added a keymap and printed keys as pressed
+4. registered a move handler in character
+5. update move to include action on right
+6. wrote update_x on circle
+7. updated case in move to include move left
+8. updated case and circle to inlcude update_y
+
 
